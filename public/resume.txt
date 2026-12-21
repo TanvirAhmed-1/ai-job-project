@@ -1,0 +1,88 @@
+Tanvir Ahmed
+Phone/WhatsApp: +8801786924911
+Address: Mirpur 1, Dhaka, Bangladesh
+Email: tanvir.79.ahmed@gmail.com
+LinkedIn: https://www.linkedin.com/in/tanvir-ahmed-38088333a
+GitHub: https://github.com/TanvirAhmed-1
+Office GitHub: https://github.com/TanvirAhmed-1078
+Portfolio: https://tanvirahmed1.netlify.app
+Professional Summary
+Full Stack Developer with 2+ years of experience in scalable SaaS, ERP, and cashless systems using React.js, Next.js, Node.js, Prisma
+ORM, and PostgreSQL. Skilled in scalable backend architecture, REST APIs, RBAC, and modern frontend development.
+Technical Skills
+Languages: JavaScript (ES6+), TypeScript, C.
+Frontend: React.js, Next.js, Redux Toolkit, Tailwind CSS, HTML5, CSS3, TypeScript, Shadcn UI.
+Backend: Node.js, Express.js, Prisma ORM, REST APIs, JWT Authentication, RBAC, SaaS Architecture, API Validation(Zod).
+Database: MongoDB, Mongoose, MySQL, PostgreSQL, Database Design, Relational Database Architecture.
+Tools & Platforms: Git, GitHub, VS Code, Figma, Firebase, Vercel, Netlify, VPS Deployment (Linux/PM2).
+Professional Experience
+Junior Full Stack Developer | Smart Software Ltd | (January 2025 – Present)
+• Developing scalable SaaS, ERP, and POS-style applications using React.js, Next.js, TypeScript, Node.js,
+Prisma, and PostgreSQL.
+• Designing and optimizing RESTful APIs with secure authentication and role-based authorization.
+• Building responsive and modern frontend interfaces using Tailwind CSS and Shadcn UI.
+Web Development Training | Programming Hero | (June 2024 – December 2024)
+Developed a strong foundation in web development and software engineering principles.
+Professional Projects
+Dekora Sportswear | Live Link
+E-Commerce & Custom Product Order Platform 12-10-25 – 02-02-26
+• Tech Stack: Next.js, Redux Toolkit, Tailwind CSS, Shadcn UI.
+• Performance Optimization: Leveraged Optimized API calls using Redux, reducing page load time by 20%,
+implementing Server-Side Rendering (SSR) to achieve faster page loads and improved SEO performance.
+• Modern UI/UX Design: Architected a highly responsive and visually appealing user interface using Tailwind CSS
+and Shadcn UI, ensuring a seamless experience across all devices.
+• Advanced Ordering System: Developed a user-friendly ordering workflow featuring semi-custom and fully-
+custom design options, allowing users to personalize products according to their preferences.
+MySBTV | Live Link
+IPTV Subscription Management Platform 05-02-26 – 14-03-26
+• Tech Stack: Next.js, TypeScript, Node.js, Express.js, Prisma ORM, PostgreSQL.
+• Subscription Management Architecture: Engineered a specialized platform using Next.js and TypeScript
+focused on managing multi-tier purchase plans for IPTV and media services.
+• Robust Backend & Database Management: Developed a scalable backend infrastructure using Express.js and
+Node.js, leveraging Prisma ORM with PostgreSQL to handle complex data relationships and user subscription.
+
+
+
+Masjid Management System (Personal Project) code: Server | Client | Live Link 20-08-25 – 03-15-26
+Full Stack Mosque Management Platform
+• Tech Stack: Next.js, Node.js, Express.js, Prisma ORM, MongoDB, Tailwind CSS, Shadcn UI.
+• Comprehensive Digital Ecosystem: Developed a full-stack digital masjid management system using
+Next.js, Tailwind CSS, and Shadcn UI to automate daily mosque operations, member management,
+donation tracking, and dynamic Iftar planning
+• Scalable Backend Architecture: Engineered a robust, modular backend using Express.js, Node.js, and
+Prisma ORM with MongoDB. Designed efficient database schemas and implemented strict runtime API
+validation utilizing Zod.
+• Security & Financial Automation: Integrated a secure JWT-based authentication and Role-Based Access
+Control (RBAC) system alongside an automated payroll and financial management module featuring
+dynamic, real-time PDF report generation.
+Virtual Event Pass System (Personal Project) code: Server 22-04-26 – 20-05-26
+Full Stack SaaS ERP/POS Platform
+• Tech Stack: Node.js, Express.js, Prisma ORM, PostgreSQL, TypeScript, Zod Validation, REST APIs.
+• SaaS Multi-Tenant Architecture & Data Isolation: Built a scalable multi-tenant backend infrastructure
+using Node.js, Express, and Prisma/PostgreSQL, implementing strict organization-based isolation and
+Role-Based Access Control (RBAC) to securely prevent cross-tenant data leaks.
+• ACID-Compliant Ledger & Transaction Logic: Engineered a secure wallet ledger and balance deduction
+system utilizing Prisma Transactions, ensuring flawless database consistency during concurrent top-ups,
+service payments, and real-time usage quotas and Implemented comprehensive request body
+validation using Zod schemas.
+ShareEventPhoto AI (Personal Project) code: Server | Client | Live Link 22-05-26 – 23-05-26
+Full-Stack AI-Powered SaaS Platform
+• Tech Stack: Next.js, Node.js, Express, Prisma ORM, PostgreSQL, Docker, Flask, DeepFace AI, Hugging Face,
+Render, Vercel.
+• Full-Stack SaaS & Multi-Tenant Architecture: Built a scalable multi-tenant infrastructure using Next.js
+and Prisma/PostgreSQL with a secure billing and ledger system, allowing photographers and event
+managers to handle isolated event dashboards, real-time user quotas, and balance deductions
+• Decoupled AI Microservice Pipeline: Designed a highly efficient microservices architecture that isolates
+heavy AI processing from core business logic (Node.js/Express). Deployed a Python Flask API inside a
+Docker container on Hugging Face Spaces (15GB RAM) for lightning-fast execution.
+• Automated Face Recognition & Guest Flow: Integrated the DeepFace (Facenet) model to build an
+automated facial recognition pipeline that scans thousands of event photos, matching them against
+guest selfies so users can scan a unique event QR code and instantly download only their specific
+pictures.
+Education
+B.Sc. in Computer Science and Engineering | Northern University Bangladesh
+Jan 2024 – Present (Expected Graduation: Dec 2026) | Dhaka, Bangladesh
+. Academic Standing: Ranked among the top 4% of the batch.
+Diploma in Engineering (Computer Technology) | Naogaon Polytechnic Institute
+2017 – 2021 | Naogaon, Bangladesh
+. Academic Result: CGPA 3.67 / 4.00.

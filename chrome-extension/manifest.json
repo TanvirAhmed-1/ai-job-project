@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "AI Job Agent Cookie Sync",
+  "version": "1.0",
+  "description": "Sync LinkedIn and Facebook session cookies to your AI Job Agent with one click.",
+  "permissions": [
+    "cookies",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.linkedin.com/*",
+    "https://*.facebook.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
